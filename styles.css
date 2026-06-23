@@ -1,0 +1,39 @@
+.container {
+    display:grid;
+    justify-content: space-evenly;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: rgb(39, 111, 206);
+    width: 600px;
+    height: 600px;
+}
+.containeritem {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+.itembutton {
+    width: 60px;
+    height: 60px;
+    color: blue;
+    font-size: 36px;
+}
+p {
+    color: white;
+}
+body {
+    background-color: rgb(100,100,100);
+}
+button {
+    font-family: "Source Code Pro", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+p {
+    font-family: "Source Code Pro", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
